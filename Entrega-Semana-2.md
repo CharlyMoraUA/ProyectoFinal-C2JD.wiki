@@ -4,7 +4,8 @@
 Estructura de desglose de trabajo
 A continuación, se presenta la EDT del proyecto ABC Jobs del Grupo 8 en formato de árbol:
 
-![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/98658179/2926e566-c678-4372-937b-3ff879f28957)
+![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/98658179/0f6b618c-3c7c-4280-a424-d4183e922969)
+
 
 
 La siguiente representación en formato tabular permite evidenciar los paquetes de trabajo identificados:
@@ -40,6 +41,9 @@ La siguiente representación en formato tabular permite evidenciar los paquetes 
     3. Documento técnico
     4. Guía de usuario
 4. Estrategia de pruebas
+    1. Definición de alcance
+    2. Descripción del presupesto
+    3. TNT (Técnicas, Niveles y Tipos)
 5. Gerencia de proyecto
     1. Planeación
     2. Estimación
