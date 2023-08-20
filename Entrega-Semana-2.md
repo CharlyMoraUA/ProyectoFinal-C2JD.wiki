@@ -50,7 +50,9 @@ La siguiente representación en formato tabular permite evidenciar los paquetes 
     3. Reportes
 
 # 3. Documento de estrategia de pruebas
-[Enlace al documento de estrategia de pruebas](https://docs.google.com/document/d/1kg30N2di69vlkGCpwTXLt0l2ov0aPH5A/edit)
+[Enlace al documento de estrategia de pruebas]
+[Estrategia de Pruebas.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12389219/Estrategia.de.Pruebas.pdf)
+
 
 # 4. Documento de visión de arquitectura
 [Enlace al documento de visión de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/ca_morar1_uniandes_edu_co/EbTBdH3o8YdLkXVadpw00hIBQi-j705STXDzWoTb2kryvg?e=CVpOSs)
