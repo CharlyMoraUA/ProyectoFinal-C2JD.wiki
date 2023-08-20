@@ -53,5 +53,5 @@ La siguiente representación en formato tabular permite evidenciar los paquetes 
 [Enlace al documento](https://docs.google.com/document/d/1kg30N2di69vlkGCpwTXLt0l2ov0aPH5A/edit)
 
 # 4. Documento de visión de arquitectura
-[Enlace al documento] 
+[Enlace al documento](https://uniandes-my.sharepoint.com/:w:/g/personal/ca_morar1_uniandes_edu_co/EbTBdH3o8YdLkXVadpw00hIBQi-j705STXDzWoTb2kryvg?e=CVpOSs)
 
