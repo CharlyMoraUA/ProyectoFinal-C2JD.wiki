@@ -1,6 +1,6 @@
-# 2. Documento del alcance
+# 1. Documento del alcance
 Estructura de Desglose de Trabajo - Proyecto Final 1
-Estructura de desglose de trabajo
+
 A continuación, se presenta la EDT del proyecto ABC Jobs del Grupo 8 en formato de árbol:
 
 ![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/98658179/0f6b618c-3c7c-4280-a424-d4183e922969)
