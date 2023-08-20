@@ -50,7 +50,6 @@ La siguiente representación en formato tabular permite evidenciar los paquetes 
     3. Reportes
 
 # 3. Documento de estrategia de pruebas
-[Enlace al documento de estrategia de pruebas]
 [Estrategia de Pruebas.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12389219/Estrategia.de.Pruebas.pdf)
 
 
