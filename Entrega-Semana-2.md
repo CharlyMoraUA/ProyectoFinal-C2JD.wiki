@@ -54,5 +54,6 @@ La siguiente representación en formato tabular permite evidenciar los paquetes 
 
 
 # 4. Documento de visión de arquitectura
-[Enlace al documento de visión de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/ca_morar1_uniandes_edu_co/EbTBdH3o8YdLkXVadpw00hIBQi-j705STXDzWoTb2kryvg?e=CVpOSs)
+Enlace al documento de visión de arquitectura
+[Vision de arquitectura.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12389229/Vision.de.arquitectura.pdf)
 
