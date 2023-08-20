@@ -55,6 +55,5 @@ La siguiente representación en formato tabular permite evidenciar los paquetes 
 
 
 # 4. Documento de visión de arquitectura
-Enlace al documento de visión de arquitectura
 [Vision de arquitectura.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12389229/Vision.de.arquitectura.pdf)
 
