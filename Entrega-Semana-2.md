@@ -48,3 +48,7 @@ La siguiente representación en formato tabular permite evidenciar los paquetes 
     1. Planeación
     2. Estimación
     3. Reportes
+
+# 2. Documento de estrategia de pruebas
+[Enlace al documento](https://docs.google.com/document/d/1kg30N2di69vlkGCpwTXLt0l2ov0aPH5A/edit)
+
