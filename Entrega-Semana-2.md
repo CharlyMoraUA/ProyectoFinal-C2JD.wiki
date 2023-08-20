@@ -1,7 +1,5 @@
-# 1. Hoja de trabajo
-[Hoja de trabajo.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12389228/Hoja.de.trabajo.pdf)
-
-# 2. Estructura de Desglose de Trabajo - Proyecto Final 1
+# 2. Documento del alcance
+Estructura de Desglose de Trabajo - Proyecto Final 1
 Estructura de desglose de trabajo
 A continuación, se presenta la EDT del proyecto ABC Jobs del Grupo 8 en formato de árbol:
 
@@ -49,6 +47,9 @@ La siguiente representación en formato tabular permite evidenciar los paquetes 
     1. Planeación
     2. Estimación
     3. Reportes
+
+# 2. Hoja de trabajo
+[Hoja de trabajo.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12389228/Hoja.de.trabajo.pdf)
 
 # 3. Documento de estrategia de pruebas
 [Estrategia de Pruebas.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12389246/Estrategia.de.Pruebas.pdf)
