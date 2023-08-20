@@ -1,5 +1,6 @@
 # 1. Hoja de trabajo
-[Enlace a hoja de trabajo](https://uniandes-my.sharepoint.com/:p:/g/personal/j_gutierrezl_uniandes_edu_co/EZuOqdKxIk1AlNFKCwtsfaYBKAkzYVbL1XWDJ-cmPR_oPw?e=HgWrnT)
+[Hoja de trabajo.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12389228/Hoja.de.trabajo.pdf)
+
 # 2. Estructura de Desglose de Trabajo - Proyecto Final 1
 Estructura de desglose de trabajo
 A continuación, se presenta la EDT del proyecto ABC Jobs del Grupo 8 en formato de árbol:
