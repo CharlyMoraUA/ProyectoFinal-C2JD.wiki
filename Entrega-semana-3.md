@@ -23,7 +23,7 @@ Finalmente esto equivale a 17*7=**119 PU para todo el proyecto**
 
 # 3. Documento de estrategia de pruebas
 
-[Estrategia de Pruebas - Semana 3.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12447058/Estrategia.de.Pruebas.-.Semana.2.pdf)
+[Estrategia de Pruebas - Grupo 8 - Proyecto Final.docx.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12449058/Estrategia.de.Pruebas.-.Grupo.8.-.Proyecto.Final.docx.pdf)
 
 # 4. Definición de frameworks y ambientes
 
