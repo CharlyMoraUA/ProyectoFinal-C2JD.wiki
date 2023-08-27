@@ -25,4 +25,5 @@ Basados en una dedicación de 12 horas por semana de cada integrante para el pro
 
 # 4. Definición de frameworks y ambientes
 
-[Definición de Frameworks y ambientes.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12448826/Definicion.de.Frameworks.y.ambientes.pdf)
+[Definición de Frameworks y ambientes.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12448828/Definicion.de.Frameworks.y.ambientes2.pdf)
+
