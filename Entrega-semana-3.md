@@ -18,3 +18,7 @@ Basados en una dedicación de 12 horas por semana de cada integrante para el pro
 **Velocidad: Horas efectivas del equipo por sprint/#horas/PHU**
 
 **Velocidad:** 76.8 horas /4.5 Horas * PHU = 17,06 (se aproxima a 17 PHU)
+
+# 3. Documento de estrategia de pruebas
+
+
