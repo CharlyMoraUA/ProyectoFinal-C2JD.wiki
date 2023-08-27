@@ -9,6 +9,8 @@ Dedicación: 100% (sobre el tiempo asignado al proyecto)
 
 Efectividad = 80%
 
+Historia base: tomamos una HU con complejidad media para calcular el esfuerzo en horas, dando un total de 4.5 horas * PHU
+
 Horas efectivas por sprint por integrante: 24 horas * 100% * 80% = 19.2 horas
 
 Horas efectivas del equipo * sprint: 76.8 horas
