@@ -21,4 +21,4 @@ Basados en una dedicación de 12 horas por semana de cada integrante para el pro
 
 # 3. Documento de estrategia de pruebas
 
-
+[Estrategia de Pruebas - Semana 2.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12447058/Estrategia.de.Pruebas.-.Semana.2.pdf)
