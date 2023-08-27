@@ -22,3 +22,8 @@ Basados en una dedicación de 12 horas por semana de cada integrante para el pro
 # 3. Documento de estrategia de pruebas
 
 [Estrategia de Pruebas - Semana 3.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12447058/Estrategia.de.Pruebas.-.Semana.2.pdf)
+
+# 4. Definición de frameworks y ambientes
+
+[Definición de Frameworks y ambientes.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12447065/Definicion.de.Frameworks.y.ambientes.pdf)
+
