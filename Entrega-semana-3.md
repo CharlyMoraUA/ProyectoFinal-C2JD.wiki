@@ -4,7 +4,7 @@
 # 2. Capacidad del grupo
 
 Basados en una dedicación de 12 horas por semana de cada integrante para el proyecto tenemos:
--
+
 Dedicación: 100% (sobre el tiempo asignado al proyecto)
 Efectividad = 80%
 
