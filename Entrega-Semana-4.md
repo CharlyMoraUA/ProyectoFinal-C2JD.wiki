@@ -1,5 +1,6 @@
 # 1. Hoja de trabajo de arquitectura
-[Hoja_Trabajo_Escenarios_Calidad.pdf]()
+[Hoja de trabajo - Semana 4.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12508003/Hoja.de.trabajo.-.Semana.4.pdf)
+
 
 # 2. Documento de estrategia de pruebas
 
