@@ -15,4 +15,10 @@ Se ha realizado una revisión del enunciado del proyecto y posteriormente un an�
 
 # Proyecto GCP
 Se ha creado un proyecto en GCP en el cual se desplegarán los componentes para la prueba:
+![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/98658179/11a34cf2-3896-42fc-b717-f273334b7be6)
+
+## Base de datos
+Si bien, en el diseño del experimento se definió que se usaría una base de datos Postgresql, durante las fases de preparación se identificó que la configuración de dicho motor usando el ORM SQLAlchemy podría ser relativamente más complejo que usando MySQL, por lo tanto, se decidió cambiar a este motor y se creo una instancia y BD en GCP:
+![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/98658179/d2a24728-8689-4f09-8580-f11bc9cf6ee9)
+![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/98658179/56681cff-5be6-43e3-9cf7-0197cbf6ca95)
 
