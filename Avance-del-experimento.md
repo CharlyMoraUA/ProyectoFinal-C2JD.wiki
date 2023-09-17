@@ -33,7 +33,14 @@ Se realizaron despliegues del contenedor de prueba, despliegues no exitosos al m
 # Microservicios
 Se ha creado un repositorio en GitHub en el cual se encuentra el código de los microservicios: 
 https://github.com/JEnriqueS/ExperimentoProyectoFinal.git
+El repositorio presenta 3 ramas
+- La rama main que es sobre la cual se dejara el código final
+- Develop que es donde se desarrollo el micro de consulta
+- Registro que es donde se esta desarrollando el micro de registro
+Una vez se haya comprobado que ambos micros funcionan correctamente se moveran los dos a la rama main
+
 ## Microservicio consulta de pruebas
-ddd
+Este micro es bastante sencillo, consta de una peticion basada en id de una prueba
+![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/99044401/d1168c28-3b33-4ba6-9193-136fb56e3438)
 
 ## Microservicio creación de pruebas
