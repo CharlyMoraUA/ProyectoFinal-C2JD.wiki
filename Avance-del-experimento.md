@@ -38,7 +38,8 @@ El repositorio presenta 3 ramas
 - La rama main que es sobre la cual se dejara el código final
 - Develop que es donde se desarrollo el micro de consulta
 - Registro que es donde se esta desarrollando el micro de registro
-Una vez se haya comprobado que ambos micros funcionan correctamente se moveran los dos a la rama main, en este momento naturalmente ambos comparten los mismo modelos
+Una vez se haya comprobado que ambos micros funcionan correctamente se moveran los dos a la rama main, en este momento naturalmente ambos micros comparten los mismos modelos
+
 ![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/99044401/6808ec7a-09a1-4903-941d-8756529a21e1)
 
 ## Microservicio consulta de pruebas
