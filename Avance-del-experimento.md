@@ -22,6 +22,14 @@ Si bien, en el diseño del experimento se definió que se usaría una base de da
 ![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/98658179/d2a24728-8689-4f09-8580-f11bc9cf6ee9)
 ![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/98658179/56681cff-5be6-43e3-9cf7-0197cbf6ca95)
 
+## Artifact Registry
+Se creo el registro de contenedores de google y se subieron ya contenedores de prueba con una version base del microservicio de creación
+![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/99044401/1296493d-a451-463b-b74b-48a6ced9eb6c)
+
+## Cloud Run
+Se realizaron despliegues del contenedor de prueba, despliegues no exitosos al momento de generar el presente reporte
+![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/99044401/f2054652-4278-4eef-bd9d-ed1df9354686)
+
 # Microservicios
 Se ha creado un repositorio en GitHub en el cual se encuentra el código de los microservicios: 
 https://github.com/JEnriqueS/ExperimentoProyectoFinal.git
