@@ -37,10 +37,13 @@ El repositorio presenta 3 ramas
 - La rama main que es sobre la cual se dejara el código final
 - Develop que es donde se desarrollo el micro de consulta
 - Registro que es donde se esta desarrollando el micro de registro
-Una vez se haya comprobado que ambos micros funcionan correctamente se moveran los dos a la rama main
+Una vez se haya comprobado que ambos micros funcionan correctamente se moveran los dos a la rama main, en este momento naturalmente ambos comparten los mismo modelos
+![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/99044401/6808ec7a-09a1-4903-941d-8756529a21e1)
 
 ## Microservicio consulta de pruebas
-Este micro es bastante sencillo, consta de una peticion basada en id de una prueba
+Este micro es bastante sencillo, consta de una petición basada en id de una prueba, se esta considerando realizar la consulta basada en el id del candidato también o en lugar de la de la prueba y que esta entregue las pruebas del candidato.
 ![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/99044401/d1168c28-3b33-4ba6-9193-136fb56e3438)
 
 ## Microservicio creación de pruebas
+En este momento solo presenta la creación de candidato, necesaria para poder crear después las pruebas asociadas al candidato, sin embargo su funcionamiento permite hacer pruebas con los contenedores en GCP conectados la base de datos al tiempo que se continua el desarrollo de los endpoints necesarios para la creación de pruebas
+![image](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/assets/99044401/2395a9b1-0037-41f1-85f2-67767830eeee)
