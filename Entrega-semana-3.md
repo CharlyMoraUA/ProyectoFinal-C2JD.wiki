@@ -13,7 +13,7 @@ Basados en una dedicación de 12 horas por semana de cada integrante para el pro
 
 **Horas efectivas por sprint por integrante (tiempo x semana x dedicación x efectividad):** 12 horas * 100% * 80% = 9,6 horas
 
-**Horas efectivas del equipo * sprint:** 38.4 horas
+**Horas efectivas del equipo * sprint:** 9.6 horas * 4 = 38.4 horas
 
 **Velocidad: Horas efectivas del equipo por semana/#horas/PHU**
 
