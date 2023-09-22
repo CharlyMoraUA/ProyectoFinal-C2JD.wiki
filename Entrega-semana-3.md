@@ -11,13 +11,13 @@ Basados en una dedicación de 12 horas por semana de cada integrante para el pro
 
 **Historia base:** tomamos una HU con complejidad media para calcular el esfuerzo en horas, dando un total de 4.5 horas * PHU
 
-**Horas efectivas por sprint por integrante (tiempo x semana x dedicación x efectividad):** 12 horas * 100% * 80% = 9,6 horas
+**Horas efectivas por sprint por integrante (tiempo x semana x dedicación x efectividad):** 12 horas * 100% * 80% = 9.6 horas
 
 **Horas efectivas del equipo * sprint:** 9.6 horas * 4 = 38.4 horas
 
 **Velocidad: Horas efectivas del equipo por semana/#horas/PHU**
 
-**Velocidad (semana):** 38.4 horas /4.5 Horas * PHU = 8,53 (se aproxima a 8 PHU por semana)
+**Velocidad (semana):** 38.4 horas /4.5 Horas * PHU = 8.53 (se aproxima a 8 PHU por semana)
 
 Finalmente esto equivale a 8*7=**56 PHU para la duración del proyecto** 
 
