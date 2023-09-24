@@ -14,3 +14,5 @@
 ### Entrega semana 6
 * [Entrega](Entrega-Semana-6)
 * [Avance del experimento](Avance-del-experimento)
+### Entrega semana 7
+* [Entrega](Entrega-Semana-7)
