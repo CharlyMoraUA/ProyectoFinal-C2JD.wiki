@@ -1,10 +1,11 @@
-# 1. Avance de experimentos de arquitectura
+# 1. Resultados experimento de arquitectura
 [Repositorio](https://github.com/JEnriqueS/ExperimentoProyectoFinal)
+[ExperimentoCQRS.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12709571/ExperimentoCQRS.pdf)
 
-# 2. Avance del prototipo versión web/móvil
+# 2. Prototipo versión web/móvil final
 https://www.figma.com/file/V9DJZdMOkpWwthLyIJfGE9/ABC-JOBS---PROTOTIPO?type=design&node-id=0%3A1&mode=design&t=ATZBLsnD39d88cGY-1 
 
-# 3. Documento de arquitectura ajustado
+# 3. Documento de arquitectura
 [Hoja de trabajo - Semana6.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12643681/Hoja.de.trabajo.-.Semana6.pdf)
 
 # 4. Plan de trabajo y tablero
