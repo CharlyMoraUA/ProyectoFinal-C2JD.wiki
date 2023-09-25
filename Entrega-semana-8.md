@@ -1,0 +1,3 @@
+- Reunion con tutor para validar que todo este en orden
+- Video de maximo 10 minutos
+- Sprint 1 listo para comenzar de inmediato el dia 1 del siguiente bimestre
