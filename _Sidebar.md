@@ -16,3 +16,5 @@
 * [Avance del experimento](Avance-del-experimento)
 ### Entrega semana 7
 * [Entrega](Entrega-Semana-7)
+### Entrega semana 8
+* [Entrega](Entrega-semana-8)
