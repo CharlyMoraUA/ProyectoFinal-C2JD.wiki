@@ -12,3 +12,6 @@ https://www.figma.com/file/V9DJZdMOkpWwthLyIJfGE9/ABC-JOBS---PROTOTIPO?type=desi
 
 # 5. Lecciones aprendidas Proyecto Integrador 1
 [Documento de lecciones aprendidas](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12755158/Lecciones.aprendidas.pdf)
+
+# 6. Documento técnico
+[Documento Tecnico.pdf](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12755254/Documento.Tecnico.pdf)
