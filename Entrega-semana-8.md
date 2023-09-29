@@ -1,10 +1,14 @@
-- Reunion con tutor para validar que todo este en orden
-- Video de maximo 10 minutos
-- Sprint 1 listo para comenzar de inmediato el dia 1 del siguiente bimestre
+# 1. Documento de arquitectura
+[Hoja de trabajo](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12643681/Hoja.de.trabajo.-.Semana6.pdf)
 
-Archivo PDF con 
-- Documento final de arquitectura Proyecto I
-- Historias de usuario detalladas del Sprint 1 del Proyecto Final II
-- Presentacion de prototipo web/mobil final
-- Documento de lecciones aprendidas Proyecto I
-- Plan de trabajo y tablero cerrados
+# 2. Plan de trabajo y tablero
+[PFC board - Agile board - Jira (atlassian.net)](https://proyectofinalc2jd.atlassian.net/jira/software/projects/PFC/boards/1)
+
+# 3. Prototipo versión web/móvil final
+https://www.figma.com/file/V9DJZdMOkpWwthLyIJfGE9/ABC-JOBS---PROTOTIPO?type=design&node-id=0%3A1&mode=design&t=ATZBLsnD39d88cGY-1 
+
+# 4. Guía de usuario - prototipo navegable
+[Guía de usuario para usar el prototipo navegable](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12755137/Documentacion.de.Mockup.de.GUI.pdf)
+
+# 5. Lecciones aprendidas Proyecto Integrador 1
+[Documento de lecciones aprendidas](https://github.com/CharlyMoraUA/ProyectoFinal-C2JD/files/12755158/Lecciones.aprendidas.pdf)
